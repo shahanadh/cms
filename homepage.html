@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <a href=".html">← Back to Home</a>
+        <h2>Book an Appointment</h2>
+    
+        <form id="apptForm">
+            <input type="text" id="patientName" placeholder="Patient Name" >
+            <select id="docSelect" >
+                <option value="">-- Select Doctor --</option>
+                <option value="Dr. Smith">Dr. Smith (Cardiology)</option>
+                <option value="Dr. Adams">Dr. Adams (Pediatrics)</option>
+            </select>
+            <input type="date" id="a" >
+            <textarea id="reason" placeholder="Reason for visit"></textarea>
+            <button type="submit" >Confirm Booking</button>
+        </form>
+    
+        <hr>
+    
+        <h3>Your Appointments</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Doctor</th>
+                    <th>Date</th>
+                    <th>Reason</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id=""></tbody>
+        </table>
+    </div>
+    
+</body>
+</html>

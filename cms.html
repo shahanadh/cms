@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>clinic management system</title>
+    <link rel="stylesheet" href="cms.css">
+</head>
+<body>
+    <div class="main">
+        <div class="nav-link">
+        <nav>
+            <ul>
+                <a href="#home page">home</a>
+                <a href="#doctors page">doctor</a>
+                <a href="#appointments">appointments</a>
+                <a href="#about">about</a>
+                <a href="#contact">contact</a>
+            </ul>
+        </nav>
+
+    </div>
+    <div class="home page">
+    
+        <h1> WELCOME BANNER</h1>
+        <image src="cmslogo.jpg" ></image>
+        <p>A Clinic Management System (CMS) is software that digitizes and streamlines a clinic's administrative and clinical operations, 
+            from patient registration, scheduling, and records (EHR/EMR) to billing, inventory, and reporting, replacing manual processes
+            to boost efficiency, reduce errors, enhance patient care, and improve resource management for healthcare providers.
+            It acts as a central hub, managing patient data securely and allowing staff to focus more on treatment by automating
+            repetitive tasks like appointment reminders and invoice generation. </p>
+        <h2> Department</h2>
+        <ul>
+            <li>Cardiology</li>
+            <li>Pediatrics</li>
+            <li>Neurology
+            </li>
+        </ul>
+    </div>
+    <div class="Doctors">
+        <h2>Find a Doctor</h2>
+        <input type="text" id="searchInput" name="Search by name" >
+        <select id="dept" onclick="Doctors()">
+            <option value="All">All Departments</option>
+            <option value="Cardiology">Cardiology</option>
+            <option value="Pediatrics">Pediatrics</option>
+            <option value="Neurology">Neurology</option>
+        </select>
+    </div>
+    <div class="displayDoctors">
+        <h2>Book an Appointment</h2>
+        <form id="apptForm">
+            <image src="sunanda.jpg"></image>
+            </image>
+            <image src="aswani.jpg"></image><br>
+            <input type="text" id="patientName" name="Patient Name" >
+            
+            <select id="doctorSelect" >
+                <option value="">Select Doctor</option>
+                <option value="Dr. Sunanda">Dr. Sunanda (Cardiology)</option>
+
+                <option value="Dr. Aswani">Dr. Aswani (Pediatrics)</option>
+            </select>
+            <input type="date" id="reason" >
+            <textarea id=" " name="Reason for visit"></textarea>
+            <button type="submit" >submit</button>
+        </form>
+    
+        <h3>Your Appointments</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Doctor</th>
+                    <th>Date</th>
+                    <th>Reason</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+        </table>
+    </div>
+    <div class="login">
+        <h2>Login</h2>
+        <form id="loginForm">
+            <input type="email" id="lEmail" name="Email" required>
+            <input type="password" id="lPass" name="Password" required>
+            <button type="submit">Login</button>
+            </form>
+        </div>
+    
+    </div>
+    
+    
+    
+</body>
+<script src="cms.js"></script>
+</html>
